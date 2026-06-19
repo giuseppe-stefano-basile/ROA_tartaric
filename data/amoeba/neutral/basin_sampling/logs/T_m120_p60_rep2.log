@@ -1,0 +1,78 @@
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: OpenMM
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 6439
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.001000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: FILE: (temporary)
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: nm
+PLUMED:   energy: kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.00831446
+PLUMED: Action WHOLEMOLECULES
+PLUMED:   with label @1
+PLUMED:   with stride 1
+PLUMED:   atoms in entity 0 : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 
+PLUMED: Action TORSION
+PLUMED:   with label tau
+PLUMED:   between atoms 3 5 9 13
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label beta_oh
+PLUMED:   between atoms 5 3 1 2
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label beta_oh_prime
+PLUMED:   between atoms 9 13 15 16
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma
+PLUMED:   between atoms 4 3 5 9
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma_prime
+PLUMED:   between atoms 14 13 9 5
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh
+PLUMED:   between atoms 7 6 5 9
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh_prime
+PLUMED:   between atoms 11 10 9 5
+PLUMED:   using periodic boundary conditions
+PLUMED: Action PRINT
+PLUMED:   with label @9
+PLUMED:   with stride 500
+PLUMED:   with arguments tau beta_oh beta_oh_prime gamma gamma_prime alpha_oh alpha_oh_prime
+PLUMED:   on file COLVAR
+PLUMED:   with format  %f
+PLUMED: END FILE: (temporary)
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1    99.085661    99.085661    99.085661    99.085661
+PLUMED: 1 Prepare dependencies                      15015001     7.072681     0.000000     0.000000     0.030422
+PLUMED: 2 Sharing data                              15015001     9.772685     0.000001     0.000000     0.050746
+PLUMED: 3 Waiting for data                          15015001     2.318214     0.000000     0.000000     0.079207
+PLUMED: 4 Calculating (forward loop)                15015001    15.468857     0.000001     0.000001     0.205575
+PLUMED: 5 Applying (backward loop)                  15015001     4.686968     0.000000     0.000000     0.060567
+PLUMED: 6 Update                                    15000001     2.688590     0.000000     0.000000     0.015694

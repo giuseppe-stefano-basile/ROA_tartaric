@@ -1,0 +1,15 @@
+*.dcd filter=lfs diff=lfs merge=lfs -text
+*.dcd.part-* filter=lfs diff=lfs merge=lfs -text
+*.chk filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.pdb text
+*.xyz text
+*.csv text
+*.tsv text
+*.md text
+*.py text
+*.json text
+*.dat text
+COLVAR text
+HILLS_* text

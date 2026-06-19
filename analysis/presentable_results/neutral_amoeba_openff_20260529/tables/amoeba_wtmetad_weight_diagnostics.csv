@@ -1,0 +1,2 @@
+n_frames,t_start_ps,t_stop_ps,duration_ns,rbias_fields,ess,max_weight_fraction,top_1pct_weight_fraction,logw_min,logw_max,logw_range
+298001,1120.0,150120.0,149.0,wt_tau.rbias;wt_gamma.rbias;wt_gamma_prime.rbias,878.152521520059,0.006388779017008344,0.8482184402119513,-29.896230389837402,6.259877804533384,36.15610819437079

@@ -1,0 +1,4 @@
+cv,plus60_min_deg,plus60_fes_kj_mol,minus60_min_deg,minus60_fes_kj_mol,trans_min_deg,trans_fes_kj_mol,plus24_min_deg,plus24_fes_kj_mol,minus140_min_deg,minus140_fes_kj_mol
+tau,62.696629231969986,0.0,-50.56179778065549,44.524859314,-171.91011235109627,23.532635882,,,,
+gamma,,,,,,,23.636363656233517,0.0,-140.000000011914,0.246746422
+gamma_prime,,,,,,,23.636363656233517,1.845066328,-140.000000011914,0.0

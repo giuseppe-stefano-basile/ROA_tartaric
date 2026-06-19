@@ -1,0 +1,24 @@
+
+[2026-05-29T14:33:56+02:00] Anion AMOEBA/OpenMM/PLUMED 150 ns campaign starting
+ROOT=/home/utente/giuseppe/jack
+RUN_DIR=/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion
+PARAM_DIR=/home/utente/giuseppe/jack/amoeba_parameterization/anion
+ENV_NAME=amoeba-openmm-plumed
+POLTYPE_ENV=poltype2-amoeba-pyscf
+GPU_ID=1
+OPENMM_PLATFORM=OpenCL
+DT_FS=1.0
+WTMETA_NS=150
+WTMETA_STEPS=150000000
+
+[2026-05-29T14:33:56+02:00] GPU status
+0, NVIDIA GeForce RTX 4090, 0, 1581, 24564
+1, NVIDIA GeForce RTX 4090, 0, 34, 24564
+
+[2026-05-29T14:33:56+02:00] Found existing anion Poltype2 outputs
+
+[2026-05-29T14:33:56+02:00] Building solvated anion AMOEBA/TINKER box
+Built system/system.xyz and system/parameters.txt
+
+[2026-05-29T14:33:57+02:00] Validating anion AMOEBA inputs
+ERROR conda.cli.main_run:execute(125): `conda run python /home/utente/giuseppe/jack/scripts/check_amoeba_openmm_inputs.py --species anion --xyz system/system.xyz --parameters /home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion/system/final.key /home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion/system/amoeba_water.prm /home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion/system/amoeba_ubiquitin.prm --expected-charge 0.0 --report validate/amoeba_input_report.md` failed. (See above for error)

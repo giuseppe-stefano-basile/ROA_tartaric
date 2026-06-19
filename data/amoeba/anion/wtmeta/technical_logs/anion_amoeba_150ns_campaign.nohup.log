@@ -1,0 +1,1480 @@
+
+[2026-05-29T14:36:25+02:00] Anion AMOEBA/OpenMM/PLUMED 150 ns campaign starting
+ROOT=/home/utente/giuseppe/jack
+RUN_DIR=/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion
+PARAM_DIR=/home/utente/giuseppe/jack/amoeba_parameterization/anion
+ENV_NAME=amoeba-openmm-plumed
+POLTYPE_ENV=poltype2-amoeba-pyscf
+GPU_ID=1
+OPENMM_PLATFORM=OpenCL
+DT_FS=1.0
+WTMETA_NS=150
+WTMETA_STEPS=150000000
+
+[2026-05-29T14:36:25+02:00] GPU status
+0, NVIDIA GeForce RTX 4090, 0, 1581, 24564
+1, NVIDIA GeForce RTX 4090, 0, 34, 24564
+
+[2026-05-29T14:36:26+02:00] Found existing anion Poltype2 outputs
+
+[2026-05-29T14:36:26+02:00] Found existing system/system.xyz and system/parameters.txt
+
+[2026-05-29T14:36:26+02:00] Validating anion AMOEBA inputs
+Validation complete: validate/amoeba_input_report.md
+
+[2026-05-29T14:36:27+02:00] Running minimization, 10 ps print-only smoke, 100 ps NVT, and 1 ns NPT
+Validation complete: validate/amoeba_input_report.md
+1 warning generated.
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: OpenMM
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 6430
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000500
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: FILE: (temporary)
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: nm
+PLUMED:   energy: kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.00831446
+PLUMED: Action WHOLEMOLECULES
+PLUMED:   with label @1
+PLUMED:   with stride 1
+PLUMED:   atoms in entity 0 : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 
+PLUMED: Action TORSION
+PLUMED:   with label tau
+PLUMED:   between atoms 2 4 8 12
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh
+PLUMED:   between atoms 6 5 4 8
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh_prime
+PLUMED:   between atoms 10 9 8 4
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma
+PLUMED:   between atoms 14 12 8 4
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma_prime
+PLUMED:   between atoms 1 2 4 8
+PLUMED:   using periodic boundary conditions
+PLUMED: Action PRINT
+PLUMED:   with label @7
+PLUMED:   with stride 100
+PLUMED:   with arguments tau alpha_oh alpha_oh_prime gamma gamma_prime
+PLUMED:   on file COLVAR_PRINTONLY
+PLUMED:   with format  %f
+PLUMED: END FILE: (temporary)
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.188823     0.188823     0.188823     0.188823
+PLUMED: 1 Prepare dependencies                         20041     0.012272     0.000001     0.000000     0.000045
+PLUMED: 2 Sharing data                                 20041     0.025917     0.000001     0.000000     0.002884
+PLUMED: 3 Waiting for data                             20041     0.005199     0.000000     0.000000     0.000019
+PLUMED: 4 Calculating (forward loop)                   20041     0.031298     0.000002     0.000001     0.000206
+PLUMED: 5 Applying (backward loop)                     20041     0.009756     0.000000     0.000000     0.000085
+PLUMED: 6 Update                                       20001     0.007180     0.000000     0.000000     0.000125
+
+[2026-05-29T15:26:32+02:00] Launching 150 ns well-tempered MetaD production
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: OpenMM
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 6430
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.001000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: FILE: (temporary)
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: nm
+PLUMED:   energy: kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.00831446
+PLUMED: Action WHOLEMOLECULES
+PLUMED:   with label @1
+PLUMED:   with stride 1
+PLUMED:   atoms in entity 0 : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 
+PLUMED: Action TORSION
+PLUMED:   with label tau
+PLUMED:   between atoms 2 4 8 12
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh
+PLUMED:   between atoms 6 5 4 8
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh_prime
+PLUMED:   between atoms 10 9 8 4
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma
+PLUMED:   between atoms 14 12 8 4
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma_prime
+PLUMED:   between atoms 1 2 4 8
+PLUMED:   using periodic boundary conditions
+PLUMED: Action METAD
+PLUMED:   with label wt_tau
+PLUMED:   with arguments tau
+PLUMED:   added component to this action:  wt_tau.bias 
+PLUMED:   Gaussian width  0.200000  Gaussian height 0.400000
+PLUMED:   Gaussian deposition pace 1000
+PLUMED:   Gaussian file HILLS_tau
+PLUMED:   Well-Tempered Bias Factor 15.000000
+PLUMED:   Hills relaxation time (tau) 87.301852
+PLUMED:   KbT 2.494339
+PLUMED:   Grid min -pi
+PLUMED:   Grid max pi
+PLUMED:   Grid bin 720
+PLUMED:   Grid uses spline interpolation
+PLUMED:   added component to this action:  wt_tau.rbias 
+PLUMED:   added component to this action:  wt_tau.rct 
+PLUMED:   The c(t) reweighting factor will be calculated every 1 hills
+PLUMED:   Bibliography [3][4][5]
+PLUMED: Action METAD
+PLUMED:   with label wt_gamma
+PLUMED:   with arguments gamma
+PLUMED:   added component to this action:  wt_gamma.bias 
+PLUMED:   Gaussian width  0.180000  Gaussian height 0.300000
+PLUMED:   Gaussian deposition pace 1000
+PLUMED:   Gaussian file HILLS_gamma
+PLUMED:   Well-Tempered Bias Factor 12.000000
+PLUMED:   Hills relaxation time (tau) 91.459083
+PLUMED:   KbT 2.494339
+PLUMED:   Grid min -pi
+PLUMED:   Grid max pi
+PLUMED:   Grid bin 720
+PLUMED:   Grid uses spline interpolation
+PLUMED:   added component to this action:  wt_gamma.rbias 
+PLUMED:   added component to this action:  wt_gamma.rct 
+PLUMED:   The c(t) reweighting factor will be calculated every 1 hills
+PLUMED:   You are using concurrent metadynamics
+PLUMED:   Bibliography [3][4][5][6]
+PLUMED: Action METAD
+PLUMED:   with label wt_gamma_prime
+PLUMED:   with arguments gamma_prime
+PLUMED:   added component to this action:  wt_gamma_prime.bias 
+PLUMED:   Gaussian width  0.180000  Gaussian height 0.300000
+PLUMED:   Gaussian deposition pace 1000
+PLUMED:   Gaussian file HILLS_gamma_prime
+PLUMED:   Well-Tempered Bias Factor 12.000000
+PLUMED:   Hills relaxation time (tau) 91.459083
+PLUMED:   KbT 2.494339
+PLUMED:   Grid min -pi
+PLUMED:   Grid max pi
+PLUMED:   Grid bin 720
+PLUMED:   Grid uses spline intLoaded /home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion/npt/state.xml without incompatible global parameters: Called setParameter() with invalid parameter name: MonteCarloPressure
+erpolation
+PLUMED:   added component to this action:  wt_gamma_prime.rbias 
+PLUMED:   added component to this action:  wt_gamma_prime.rct 
+PLUMED:   The c(t) reweighting factor will be calculated every 1 hills
+PLUMED:   You are using concurrent metadynamics
+PLUMED:   Bibliography [3][4][5][6]
+PLUMED: Action PRINT
+PLUMED:   with label @10
+PLUMED:   with stride 500
+PLUMED:   with arguments tau alpha_oh alpha_oh_prime gamma gamma_prime wt_tau.bias wt_tau.rbias wt_tau.rct wt_gamma.bias wt_gamma.rbias wt_gamma.rct wt_gamma_prime.bias wt_gamma_prime.rbias wt_gamma_prime.rct
+PLUMED:   on file COLVAR
+PLUMED:   with format  %f
+PLUMED: END FILE: (temporary)
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1  3110.047349  3110.047349  3110.047349  3110.047349
+PLUMED: 1 Prepare dependencies                     150150001   105.052179     0.000001     0.000000     0.000091
+PLUMED: 2 Sharing data                             150150001   147.380465     0.000001     0.000000     0.004692
+PLUMED: 3 Waiting for data                         150150001    28.769142     0.000000     0.000000     0.000022
+PLUMED: 4 Calculating (forward loop)               150150001  1656.884883     0.000011     0.000006     0.002864
+PLUMED: 5 Applying (backward loop)                 150150001   448.362243     0.000003     0.000002     0.002860
+PLUMED: 6 Update                                   150000001    96.054390     0.000001     0.000000     0.008811
+
+[2026-06-03T13:05:03+02:00] WTMetaD finished; running standard analysis
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label tau
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments tau
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : metad/HILLS_tau
+PLUMED:    
+PLUMED:   No boundaries defined: need to do a prescreening of hills 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_tau
+PLUMED:   closing file metad/HILLS_tau
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED:   found boundaries from hillsfile: 
+PLUMED:   variable tau min: -3.14159 max: 3.14159 nbin: 89
+PLUMED:   done!
+PLUMED:    
+PLUMED:   Doing only one integration: no stride 
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  analysis/production_150ns/metad/tau_fes.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_tau
+PLUMED:   closing file metad/HILLS_tau
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     1.055835     1.055835     1.055835     1.055835
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000034     0.000034     0.000034     0.000034
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label tau
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments tau
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : metad/HILLS_tau
+PLUMED:    
+PLUMED:   No boundaries defined: need to do a prescreening of hills 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_tau
+PLUMED:   closing file metad/HILLS_tau
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED:   found boundaries from hillsfile: 
+PLUMED:   variable tau min: -3.14159 max: 3.14159 nbin: 89
+PLUMED:   done!
+PLUMED:    
+PLUMED:   Doing integration slices every 2500 kernels
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  analysis/production_150ns/metad/tau_fes_stride.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_tau
+PLUMED:   done with this chunk: now with 2500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat0.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 5000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat1.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 7500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat2.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 10000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat3.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 12500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat4.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 15000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat5.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 17500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat6.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 20000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat7.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 22500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat8.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 25000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat9.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 27500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat10.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 30000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat11.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 32500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat12.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 35000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat13.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 37500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat14.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 40000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat15.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 42500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat16.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 45000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat17.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 47500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat18.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 50000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat19.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 52500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat20.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 55000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat21.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 57500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat22.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 60000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat23.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 62500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat24.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 65000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat25.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 67500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat26.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 70000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat27.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 72500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat28.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 75000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat29.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 77500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat30.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 80000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat31.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 82500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat32.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 85000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat33.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 87500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat34.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 90000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat35.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 92500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat36.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 95000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat37.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 97500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat38.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 100000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat39.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 102500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat40.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 105000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat41.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 107500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat42.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 110000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat43.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 112500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat44.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 115000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat45.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 117500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat46.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 120000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat47.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 122500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat48.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 125000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat49.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 127500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat50.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 130000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat51.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 132500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat52.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 135000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat53.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 137500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat54.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 140000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat55.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 142500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat56.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 145000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat57.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 147500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat58.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 150000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat59.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   closing file metad/HILLS_tau
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 0 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/tau_fes_stride.dat60.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     1.067743     1.067743     1.067743     1.067743
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000038     0.000038     0.000038     0.000038
+Wrote analysis/production_150ns/metad/tau_fes.png
+Wrote analysis/production_150ns/metad/tau_fes_convergence.png
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label gamma
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments gamma
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : metad/HILLS_gamma
+PLUMED:    
+PLUMED:   No boundaries defined: need to do a prescreening of hills 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma
+PLUMED:   closing file metad/HILLS_gamma
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED:   found boundaries from hillsfile: 
+PLUMED:   variable gamma min: -3.14159 max: 3.14159 nbin: 99
+PLUMED:   done!
+PLUMED:    
+PLUMED:   Doing only one integration: no stride 
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  analysis/production_150ns/metad/gamma_fes.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma
+PLUMED:   closing file metad/HILLS_gamma
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     1.064322     1.064322     1.064322     1.064322
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000036     0.000036     0.000036     0.000036
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label gamma
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments gamma
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : metad/HILLS_gamma
+PLUMED:    
+PLUMED:   No boundaries defined: need to do a prescreening of hills 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma
+PLUMED:   closing file metad/HILLS_gamma
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED:   found boundaries from hillsfile: 
+PLUMED:   variable gamma min: -3.14159 max: 3.14159 nbin: 99
+PLUMED:   done!
+PLUMED:    
+PLUMED:   Doing integration slices every 2500 kernels
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  analysis/production_150ns/metad/gamma_fes_stride.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma
+PLUMED:   done with this chunk: now with 2500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat0.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 5000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat1.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 7500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat2.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 10000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat3.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 12500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat4.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 15000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat5.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 17500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat6.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 20000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat7.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 22500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat8.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 25000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat9.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 27500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat10.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 30000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat11.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 32500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat12.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 35000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat13.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 37500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat14.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 40000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat15.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 42500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat16.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 45000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat17.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 47500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat18.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 50000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat19.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 52500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat20.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 55000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat21.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 57500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat22.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 60000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat23.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 62500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat24.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 65000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat25.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 67500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat26.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 70000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat27.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 72500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat28.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 75000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat29.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 77500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat30.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 80000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat31.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 82500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat32.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 85000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat33.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 87500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat34.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 90000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat35.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 92500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat36.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 95000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat37.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 97500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat38.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 100000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat39.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 102500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat40.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 105000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat41.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 107500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat42.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 110000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat43.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 112500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat44.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 115000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat45.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 117500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat46.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 120000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat47.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 122500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat48.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 125000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat49.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 127500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat50.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 130000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat51.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 132500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat52.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 135000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat53.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 137500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat54.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 140000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat55.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 142500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat56.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 145000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat57.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 147500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat58.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 150000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat59.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   closing file metad/HILLS_gamma
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 0 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_fes_stride.dat60.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     1.078476     1.078476     1.078476     1.078476
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000041     0.000041     0.000041     0.000041
+Wrote analysis/production_150ns/metad/gamma_fes.png
+Wrote analysis/production_150ns/metad/gamma_fes_convergence.png
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label gamma_prime
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments gamma_prime
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : metad/HILLS_gamma_prime
+PLUMED:    
+PLUMED:   No boundaries defined: need to do a prescreening of hills 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma_prime
+PLUMED:   closing file metad/HILLS_gamma_prime
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED:   found boundaries from hillsfile: 
+PLUMED:   variable gamma_prime min: -3.14159 max: 3.14159 nbin: 99
+PLUMED:   done!
+PLUMED:    
+PLUMED:   Doing only one integration: no stride 
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  analysis/production_150ns/metad/gamma_prime_fes.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma_prime
+PLUMED:   closing file metad/HILLS_gamma_prime
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     1.187877     1.187877     1.187877     1.187877
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000042     0.000042     0.000042     0.000042
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label gamma_prime
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments gamma_prime
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : metad/HILLS_gamma_prime
+PLUMED:    
+PLUMED:   No boundaries defined: need to do a prescreening of hills 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma_prime
+PLUMED:   closing file metad/HILLS_gamma_prime
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 150000 kernels  
+PLUMED:   found boundaries from hillsfile: 
+PLUMED:   variable gamma_prime min: -3.14159 max: 3.14159 nbin: 99
+PLUMED:   done!
+PLUMED:    
+PLUMED:   Doing integration slices every 2500 kernels
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  analysis/production_150ns/metad/gamma_prime_fes_stride.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file metad/HILLS_gamma_prime
+PLUMED:   done with this chunk: now with 2500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat0.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 5000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat1.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 7500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat2.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 10000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat3.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 12500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat4.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 15000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat5.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 17500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat6.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 20000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat7.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 22500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat8.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 25000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat9.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 27500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat10.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 30000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat11.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 32500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat12.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 35000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat13.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 37500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat14.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 40000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat15.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 42500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat16.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 45000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat17.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 47500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat18.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 50000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat19.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 52500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat20.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 55000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat21.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 57500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat22.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 60000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat23.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 62500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat24.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 65000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat25.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 67500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat26.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 70000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat27.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 72500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat28.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 75000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat29.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 77500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat30.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 80000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat31.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 82500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat32.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 85000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat33.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 87500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat34.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 90000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat35.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 92500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat36.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 95000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat37.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 97500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat38.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 100000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat39.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 102500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat40.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 105000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat41.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 107500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat42.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 110000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat43.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 112500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat44.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 115000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat45.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 117500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat46.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 120000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat47.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 122500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat48.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 125000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat49.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 127500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat50.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 130000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat51.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 132500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat52.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 135000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat53.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 137500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat54.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 140000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat55.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 142500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat56.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 145000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat57.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 147500 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat58.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   done with this chunk: now with 150000 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat59.dat 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   closing file metad/HILLS_gamma_prime
+PLUMED:   now total 150000 kernels 
+PLUMED:   final chunk: now with 0 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file analysis/production_150ns/metad/gamma_prime_fes_stride.dat60.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     1.080385     1.080385     1.080385     1.080385
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000041     0.000041     0.000041     0.000041
+Wrote analysis/production_150ns/metad/gamma_prime_fes.png
+Wrote analysis/production_150ns/metad/gamma_prime_fes_convergence.png
+Wrote analysis/production_150ns/dihedrals/colvar_dihedral_summary.csv
+Wrote analysis/production_150ns/dihedrals/colvar_dihedral_histograms.csv
+
+[2026-06-03T13:10:10+02:00] Anion 150 ns campaign completed

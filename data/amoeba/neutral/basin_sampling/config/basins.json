@@ -1,0 +1,207 @@
+{
+  "created": "2026-05-25T12:23:06",
+  "source": "/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral",
+  "colvar": "/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/analysis/final_convergence_150ns_20260520/stitched_snapshot/COLVAR",
+  "dcd": "/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/metad/wtmeta.dcd",
+  "topology_pdb": "/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/metad/wtmeta_final.pdb",
+  "temperature": 300.0,
+  "replicas_per_basin": 3,
+  "ns_per_replica": 15.0,
+  "steps_per_replica": 15000000,
+  "dcd_start_ps": 51125.0,
+  "dcd_end_ps": 150120.0,
+  "dcd_stride_ps": 5.0,
+  "basins": [
+    {
+      "name": "T_m120_m120",
+      "label": "tau trans, gamma -120, gamma_prime -120",
+      "sectors": {
+        "tau": "trans",
+        "gamma": "m120",
+        "gamma_prime": "m120"
+      },
+      "centers_deg": {
+        "tau": 180.0,
+        "gamma": -120.0,
+        "gamma_prime": -120.0
+      },
+      "wtmeta_population": 0.5142063303507203
+    },
+    {
+      "name": "T_m120_near0",
+      "label": "tau trans, gamma -120, gamma_prime near 0",
+      "sectors": {
+        "tau": "trans",
+        "gamma": "m120",
+        "gamma_prime": "near0"
+      },
+      "centers_deg": {
+        "tau": 180.0,
+        "gamma": -120.0,
+        "gamma_prime": 0.0
+      },
+      "wtmeta_population": 0.06125785347782868
+    },
+    {
+      "name": "T_m120_p60",
+      "label": "tau trans, gamma -120, gamma_prime +60",
+      "sectors": {
+        "tau": "trans",
+        "gamma": "m120",
+        "gamma_prime": "p60"
+      },
+      "centers_deg": {
+        "tau": 180.0,
+        "gamma": -120.0,
+        "gamma_prime": 60.0
+      },
+      "wtmeta_population": 0.054345556477991386
+    },
+    {
+      "name": "T_near0_m120",
+      "label": "tau trans, gamma near 0, gamma_prime -120",
+      "sectors": {
+        "tau": "trans",
+        "gamma": "near0",
+        "gamma_prime": "m120"
+      },
+      "centers_deg": {
+        "tau": 180.0,
+        "gamma": 0.0,
+        "gamma_prime": -120.0
+      },
+      "wtmeta_population": 0.04722530676778441
+    }
+  ],
+  "representatives": {
+    "T_m120_m120": [
+      {
+        "replica": 1,
+        "colvar_index": 284103,
+        "time_ps": 143171.5,
+        "dcd_frame": 18409,
+        "weight": 0.0038336488073965847,
+        "tau_deg": -174.09282498004404,
+        "gamma_deg": -123.11189980599609,
+        "gamma_prime_deg": -120.63168010243379
+      },
+      {
+        "replica": 2,
+        "colvar_index": 163057,
+        "time_ps": 82648.5,
+        "dcd_frame": 6305,
+        "weight": 0.0027899559499312016,
+        "tau_deg": 175.9421035596083,
+        "gamma_deg": -123.92664579067213,
+        "gamma_prime_deg": -119.76886295874628
+      },
+      {
+        "replica": 3,
+        "colvar_index": 249787,
+        "time_ps": 126013.5,
+        "dcd_frame": 14978,
+        "weight": 0.003118556845463453,
+        "tau_deg": -179.67389227085437,
+        "gamma_deg": -122.33405230332649,
+        "gamma_prime_deg": -126.59829069358766
+      }
+    ],
+    "T_m120_near0": [
+      {
+        "replica": 1,
+        "colvar_index": 200409,
+        "time_ps": 101324.5,
+        "dcd_frame": 10040,
+        "weight": 0.000687753722795115,
+        "tau_deg": 179.83896141163154,
+        "gamma_deg": -122.70234957403659,
+        "gamma_prime_deg": 6.195106159852031
+      },
+      {
+        "replica": 2,
+        "colvar_index": 223350,
+        "time_ps": 112795.0,
+        "dcd_frame": 12334,
+        "weight": 0.00044346208803807395,
+        "tau_deg": -179.37131325924577,
+        "gamma_deg": -116.22082181239867,
+        "gamma_prime_deg": 5.555112302690901
+      },
+      {
+        "replica": 3,
+        "colvar_index": 159559,
+        "time_ps": 80899.5,
+        "dcd_frame": 5955,
+        "weight": 0.000360047673956297,
+        "tau_deg": -176.9200852201171,
+        "gamma_deg": -119.19504572692276,
+        "gamma_prime_deg": 5.974230929829105
+      }
+    ],
+    "T_m120_p60": [
+      {
+        "replica": 1,
+        "colvar_index": 193435,
+        "time_ps": 97837.5,
+        "dcd_frame": 9342,
+        "weight": 7.245019180180468e-05,
+        "tau_deg": -179.02163711687743,
+        "gamma_deg": -116.45802633958283,
+        "gamma_prime_deg": 62.30726945975309
+      },
+      {
+        "replica": 2,
+        "colvar_index": 229595,
+        "time_ps": 115917.5,
+        "dcd_frame": 12958,
+        "weight": 4.476315350246015e-05,
+        "tau_deg": -179.9030753889067,
+        "gamma_deg": -119.12010284731966,
+        "gamma_prime_deg": 60.26438844121415
+      },
+      {
+        "replica": 3,
+        "colvar_index": 254916,
+        "time_ps": 128578.0,
+        "dcd_frame": 15491,
+        "weight": 3.285426998806006e-05,
+        "tau_deg": 177.04854235778544,
+        "gamma_deg": -119.66005827345093,
+        "gamma_prime_deg": 56.97881926081595
+      }
+    ],
+    "T_near0_m120": [
+      {
+        "replica": 1,
+        "colvar_index": 109548,
+        "time_ps": 55894.0,
+        "dcd_frame": 954,
+        "weight": 0.000339750339620097,
+        "tau_deg": -179.770779434011,
+        "gamma_deg": 3.8655170606295997,
+        "gamma_prime_deg": -121.1936944036776
+      },
+      {
+        "replica": 2,
+        "colvar_index": 212913,
+        "time_ps": 107576.5,
+        "dcd_frame": 11290,
+        "weight": 0.00033738517606546976,
+        "tau_deg": -170.57990614653792,
+        "gamma_deg": 2.151857591172842,
+        "gamma_prime_deg": -121.14356059660366
+      },
+      {
+        "replica": 3,
+        "colvar_index": 133893,
+        "time_ps": 68066.5,
+        "dcd_frame": 3388,
+        "weight": 0.000281005310675666,
+        "tau_deg": -176.547433470164,
+        "gamma_deg": 13.792927593743343,
+        "gamma_prime_deg": -123.54826446276773
+      }
+    ]
+  },
+  "covered_wtmeta_population": 0.6770350470743247
+}

@@ -1,0 +1,135 @@
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: OpenMM
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 6439
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.001000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: FILE: (temporary)
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: nm
+PLUMED:   energy: kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.00831446
+PLUMED: Action WHOLEMOLECULES
+PLUMED:   with label @1
+PLUMED:   with stride 1
+PLUMED:   atoms in entity 0 : 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 
+PLUMED: Action TORSION
+PLUMED:   with label tau
+PLUMED:   between atoms 3 5 9 13
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label beta_oh
+PLUMED:   between atoms 5 3 1 2
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label beta_oh_prime
+PLUMED:   between atoms 9 13 15 16
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma
+PLUMED:   between atoms 4 3 5 9
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label gamma_prime
+PLUMED:   between atoms 14 13 9 5
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh
+PLUMED:   between atoms 7 6 5 9
+PLUMED:   using periodic boundary conditions
+PLUMED: Action TORSION
+PLUMED:   with label alpha_oh_prime
+PLUMED:   between atoms 11 10 9 5
+PLUMED:   using periodic boundary conditions
+PLUMED: Action METAD
+PLUMED:   with label wt_tau
+PLUMED:   with arguments tau
+PLUMED:   added component to this action:  wt_tau.bias 
+PLUMED:   Gaussian width  0.200000  Gaussian height 0.400000
+PLUMED:   Gaussian deposition pace 1000
+PLUMED:   Gaussian file HILLS_tau
+PLUMED:   Well-Tempered Bias Factor 15.000000
+PLUMED:   Hills relaxation time (tau) 87.301852
+PLUMED:   KbT 2.494339
+PLUMED:   Grid min -pi
+PLUMED:   Grid max pi
+PLUMED:   Grid bin 720
+PLUMED:   Grid uses spline interpolation
+PLUMED:   added component to this action:  wt_tau.rbias 
+PLUMED:   added component to this action:  wt_tau.rct 
+PLUMED:   The c(t) reweighting factor will be calculated every 1 hills
+PLUMED:   Bibliography [3][4][5]
+PLUMED: Action METAD
+PLUMED:   with label wt_gamma
+PLUMED:   with arguments gamma
+PLUMED:   added component to this action:  wt_gamma.bias 
+PLUMED:   Gaussian width  0.180000  Gaussian height 0.300000
+PLUMED:   Gaussian deposition pace 1000
+PLUMED:   Gaussian file HILLS_gamma
+PLUMED:   Well-Tempered Bias Factor 12.000000
+PLUMED:   Hills relaxation time (tau) 91.459083
+PLUMED:   KbT 2.494339
+PLUMED:   Grid min -pi
+PLUMED:   Grid max pi
+PLUMED:   Grid bin 720
+PLUMED:   Grid uses spline interpolation
+PLUMED:   added component to this action:  wt_gamma.rbias 
+PLUMED:   added component to this action:  wt_gamma.rct 
+PLUMED:   The c(t) reweighting factor will be calculated every 1 hills
+PLUMED:   You are using concurrent metadynamics
+PLUMED:   Bibliography [3][4][5][6]
+PLUMED: Action METAD
+PLUMED:   with label wt_gamma_prime
+PLUMED:   with arguments gamma_prime
+PLUMED:   added component to this action:  wt_gamma_prime.bias 
+PLUMED:   Gaussian width  0.180000  Gaussian height 0.300000
+PLUMED:   Gaussian depoLoaded /home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/npt/state.xml without incompatible global parameters: Called setParameter() with invalid parameter name: MonteCarloPressure
+sition pace 1000
+PLUMED:   Gaussian file HILLS_gamma_prime
+PLUMED:   Well-Tempered Bias Factor 12.000000
+PLUMED:   Hills relaxation time (tau) 91.459083
+PLUMED:   KbT 2.494339
+PLUMED:   Grid min -pi
+PLUMED:   Grid max pi
+PLUMED:   Grid bin 720
+PLUMED:   Grid uses spline interpolation
+PLUMED:   added component to this action:  wt_gamma_prime.rbias 
+PLUMED:   added component to this action:  wt_gamma_prime.rct 
+PLUMED:   The c(t) reweighting factor will be calculated every 1 hills
+PLUMED:   You are using concurrent metadynamics
+PLUMED:   Bibliography [3][4][5][6]
+PLUMED: Action PRINT
+PLUMED:   with label @12
+PLUMED:   with stride 500
+PLUMED:   with arguments tau beta_oh beta_oh_prime gamma gamma_prime alpha_oh alpha_oh_prime wt_tau.bias wt_tau.rbias wt_tau.rct wt_gamma.bias wt_gamma.rbias wt_gamma.rct wt_gamma_prime.bias wt_gamma_prime.rbias wt_gamma_prime.rct
+PLUMED:   on file COLVAR
+PLUMED:   with format  %f
+PLUMED: END FILE: (temporary)
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1  1253.059060  1253.059060  1253.059060  1253.059060
+PLUMED: 1 Prepare dependencies                      50050001    37.976112     0.000001     0.000000     0.000040
+PLUMED: 2 Sharing data                              50050001    61.091260     0.000001     0.000000     0.006570
+PLUMED: 3 Waiting for data                          50050001    15.873246     0.000000     0.000000     0.000098
+PLUMED: 4 Calculating (forward loop)                50050001   652.273661     0.000013     0.000005     0.002972
+PLUMED: 5 Applying (backward loop)                  50050001   185.541362     0.000004     0.000002     0.000110
+PLUMED: 6 Update                                    50000001    36.221468     0.000001     0.000000     0.008709

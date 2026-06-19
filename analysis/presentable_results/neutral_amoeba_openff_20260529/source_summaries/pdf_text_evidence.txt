@@ -1,0 +1,18 @@
+ROA_L-Tartaric-1-39-44.pdf text evidence:
+11:(WHAM)
+25:List of dihedrals
+67:Scan of the tau angle
+85:lowest-energy dihedral
+86:conformations.
+87:26 structures with
+88:abs(tau) > 150 degrees
+90:Based on QM relaxed-scan results, I use the structures at the lowest-energy dihedral conformations.
+91:26 structures with abs(tau) > 150 degrees
+93:Based on QM relaxed-scan results, I use the structures at the lowest-energy dihedral conformations.
+94:26 structures with abs(tau) > 150 degrees
+
+Rendered PDF reference pages used:
+iocb_amber_amoeba_torsions_page.png
+iocb_free_md_torsions_page.png
+iocb_tau_qm_wham_page.png
+roa_tau_wham_qm_page.png

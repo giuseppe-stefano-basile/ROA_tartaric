@@ -1,0 +1,16 @@
+{
+  "created": "2026-06-04T16:31:32",
+  "source_colvar": "/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion/metad/COLVAR",
+  "n_frames": 300001,
+  "time_start_ps": 1120.0,
+  "time_stop_ps": 151120.0,
+  "duration_ns": 150.0,
+  "rbias_fields": "wt_tau.rbias;wt_gamma.rbias;wt_gamma_prime.rbias",
+  "ess": 12647.236713455864,
+  "ess_fraction": 0.04215731518713559,
+  "top_0p1_percent_weight_mass": 0.07475946707979521,
+  "top_1_percent_weight_mass": 0.37211097012643063,
+  "top_5_percent_weight_mass": 0.8269297503117234,
+  "max_normalized_weight": 0.0012292679707790212,
+  "logw_range": 68.31131520473673
+}

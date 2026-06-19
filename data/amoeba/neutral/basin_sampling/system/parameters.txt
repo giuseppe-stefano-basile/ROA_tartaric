@@ -1,0 +1,2 @@
+/home/utente/giuseppe/jack/runs/amoeba_basin_sampling_full_20260525/neutral/system/final.key
+/home/utente/giuseppe/jack/runs/amoeba_basin_sampling_full_20260525/neutral/system/amoeba_water.prm

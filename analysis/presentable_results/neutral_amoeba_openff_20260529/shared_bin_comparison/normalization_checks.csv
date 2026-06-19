@@ -1,0 +1,15 @@
+force,dihedral,bin_width_deg,integral
+OpenFF_OPC_80ns,tau,2.5,1.0
+AMOEBA_basin_adjusted,tau,2.5,1.0
+OpenFF_OPC_80ns,gamma,2.5,0.9999999999999999
+AMOEBA_basin_adjusted,gamma,2.5,0.9999999999999999
+OpenFF_OPC_80ns,gamma_prime,2.5,1.0
+AMOEBA_basin_adjusted,gamma_prime,2.5,0.9999999999999999
+OpenFF_OPC_80ns,beta_oh,2.5,1.0
+AMOEBA_basin_adjusted,beta_oh,2.5,0.9999999999999999
+OpenFF_OPC_80ns,beta_oh_prime,2.5,0.9999999999999999
+AMOEBA_basin_adjusted,beta_oh_prime,2.5,1.0
+OpenFF_OPC_80ns,alpha_oh,2.5,1.0
+AMOEBA_basin_adjusted,alpha_oh,2.5,1.0
+OpenFF_OPC_80ns,alpha_oh_prime,2.5,1.0
+AMOEBA_basin_adjusted,alpha_oh_prime,2.5,1.0

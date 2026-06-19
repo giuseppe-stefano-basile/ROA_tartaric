@@ -1,0 +1,46 @@
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.9.2 (git: Unknown) compiled on Sep  4 2024 at 12:23:39
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed
+PLUMED: For installed feature, see /home/utente/miniconda3/envs/amoeba-openmm-plumed/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: 
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 1
+PLUMED: File suffix: 
+PLUMED: Timestep: 0.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED: Action FAKE
+PLUMED:   with label gamma_prime
+PLUMED: Action FUNCSUMHILLS
+PLUMED:   with label @1
+PLUMED:   with arguments gamma_prime
+PLUMED:   Output format is %14.9f
+PLUMED:   hillsfile  : runs/amoeba_openmm_plumed_wtmeta/neutral/metad_extend200/HILLS_gamma_prime
+PLUMED:   Doing only one integration: no stride 
+PLUMED:   mintozero: bias/histogram will be translated to have the minimum value equal to zero
+PLUMED:   output file for fes/bias  is :  runs/amoeba_openmm_plumed_wtmeta/neutral/analysis/final_convergence_200ns_20260612/fes/gamma_prime_latest_fes.dat
+PLUMED: 
+PLUMED:   Now calculating...
+PLUMED: 
+PLUMED:   reading hills: 
+PLUMED:   doing serialread 
+PLUMED:   opening file runs/amoeba_openmm_plumed_wtmeta/neutral/metad_extend200/HILLS_gamma_prime
+PLUMED:   closing file runs/amoeba_openmm_plumed_wtmeta/neutral/metad_extend200/HILLS_gamma_prime
+PLUMED:   now total 198880 kernels 
+PLUMED:   final chunk: now with 198880 kernels  
+PLUMED: 
+PLUMED:   Writing full grid on file runs/amoeba_openmm_plumed_wtmeta/neutral/analysis/final_convergence_200ns_20260612/fes/gamma_prime_latest_fes.dat 
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED: 0 Summing hills                                    1     2.787005     2.787005     2.787005     2.787005
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.000038     0.000038     0.000038     0.000038

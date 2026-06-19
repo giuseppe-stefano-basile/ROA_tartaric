@@ -1,0 +1,11 @@
+# Anion AMOEBA basin-sampling print-only monitor.
+UNITS LENGTH=nm TIME=ps ENERGY=kj/mol
+WHOLEMOLECULES ENTITY0=1-14
+
+tau: TORSION ATOMS=2,4,8,12
+alpha_oh: TORSION ATOMS=6,5,4,8
+alpha_oh_prime: TORSION ATOMS=10,9,8,4
+gamma: TORSION ATOMS=14,12,8,4
+gamma_prime: TORSION ATOMS=1,2,4,8
+
+PRINT STRIDE=500 ARG=tau,alpha_oh,alpha_oh_prime,gamma,gamma_prime FILE=COLVAR

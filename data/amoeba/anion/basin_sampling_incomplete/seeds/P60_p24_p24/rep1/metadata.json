@@ -1,0 +1,10 @@
+{
+  "replica": 1,
+  "colvar_index": 152,
+  "time_ps": 1196.0,
+  "dcd_frame": 14,
+  "weight": 0.0012292679707790212,
+  "tau_deg": 59.41245749563413,
+  "gamma_deg": 29.596192203262177,
+  "gamma_prime_deg": 27.224605297656694
+}

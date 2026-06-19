@@ -1,0 +1,78 @@
+{
+  "neutral": {
+    "description": "Neutral L-(+)-tartaric acid. Atom names/indices assume the provided solute is first in the coordinate file.",
+    "charge": 0,
+    "smiles": "[C@@H]([C@H](C(=O)O)O)(C(=O)O)O",
+    "mapped_smiles": "[O:1]([H:2])[C:3](=[O:4])[C@@:5]([O:6][H:7])([H:8])[C@:9]([O:10][H:11])([H:12])[C:13](=[O:14])[O:15][H:16]",
+    "solute_natoms": 16,
+    "tau": {
+      "label": "C1-C2-C3-C4",
+      "atom_names": ["C1", "C2", "C3", "C4"],
+      "fallback_atoms_gmx": [3, 5, 9, 13]
+    },
+    "monitor_dihedrals": {
+      "tau": {
+        "atom_names": ["C1", "C2", "C3", "C4"],
+        "fallback_atoms_gmx": [3, 5, 9, 13]
+      },
+      "beta_oh": {
+        "atom_names": ["C2", "C1", "O1", "H1"],
+        "fallback_atoms_gmx": [5, 3, 1, 2]
+      },
+      "beta_oh_prime": {
+        "atom_names": ["C3", "C4", "O2", "H2"],
+        "fallback_atoms_gmx": [9, 13, 15, 16]
+      },
+      "gamma": {
+        "atom_names": ["O3", "C1", "C2", "C3"],
+        "fallback_atoms_gmx": [4, 3, 5, 9]
+      },
+      "gamma_prime": {
+        "atom_names": ["O4", "C4", "C3", "C2"],
+        "fallback_atoms_gmx": [14, 13, 9, 5]
+      },
+      "alpha_oh": {
+        "atom_names": ["H3", "O5", "C2", "C3"],
+        "fallback_atoms_gmx": [7, 6, 5, 9]
+      },
+      "alpha_oh_prime": {
+        "atom_names": ["H6", "O6", "C3", "C2"],
+        "fallback_atoms_gmx": [11, 10, 9, 5]
+      }
+    }
+  },
+  "anion": {
+    "description": "Dianionic L-tartarate. Add two Na+ ions for final production if starting from the provided net -2 Amber box.",
+    "charge": -2,
+    "smiles": "[C@@H]([C@H](C(=O)[O-])O)(C(=O)[O-])O",
+    "mapped_smiles": "[O-:1][C:2](=[O:3])[C@@:4]([O:5][H:6])([H:7])[C@:8]([O:9][H:10])([H:11])[C:12](=[O:13])[O-:14]",
+    "solute_natoms": 14,
+    "tau": {
+      "label": "C1-C2-C3-C4",
+      "atom_names": ["C1", "C2", "C3", "C4"],
+      "fallback_atoms_gmx": [2, 4, 8, 12]
+    },
+    "monitor_dihedrals": {
+      "tau": {
+        "atom_names": ["C1", "C2", "C3", "C4"],
+        "fallback_atoms_gmx": [2, 4, 8, 12]
+      },
+      "alpha_oh": {
+        "atom_names": ["H1", "O4", "C2", "C3"],
+        "fallback_atoms_gmx": [6, 5, 4, 8]
+      },
+      "alpha_oh_prime": {
+        "atom_names": ["H3", "O5", "C3", "C2"],
+        "fallback_atoms_gmx": [10, 9, 8, 4]
+      },
+      "gamma": {
+        "atom_names": ["O6", "C4", "C3", "C2"],
+        "fallback_atoms_gmx": [14, 12, 8, 4]
+      },
+      "gamma_prime": {
+        "atom_names": ["O1", "C1", "C2", "C3"],
+        "fallback_atoms_gmx": [1, 2, 4, 8]
+      }
+    }
+  }
+}

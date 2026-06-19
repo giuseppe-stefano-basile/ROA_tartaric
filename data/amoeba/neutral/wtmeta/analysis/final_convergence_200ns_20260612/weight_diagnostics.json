@@ -1,0 +1,20 @@
+{
+  "created": "2026-06-12Tanalysis",
+  "source_colvar": "/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/metad_extend200/COLVAR",
+  "n_frames": 397762,
+  "t_start_ps": 1120.0,
+  "t_stop_ps": 200000.0,
+  "duration_ns": 198.88,
+  "rbias_fields": "wt_tau.rbias;wt_gamma.rbias;wt_gamma_prime.rbias",
+  "ess": 878.1525215200799,
+  "ess_fraction": 0.002207733573141929,
+  "top_0p1_percent_weight_mass": 0.5001709870121047,
+  "top_1_percent_weight_mass": 0.8842391067344669,
+  "top_5_percent_weight_mass": 0.9889071619893858,
+  "max_normalized_weight": 0.006388779017008269,
+  "max_weight_fraction": 0.006388779017008269,
+  "top_1pct_weight_fraction": 0.8842391067344669,
+  "logw_min": -62.72103168697196,
+  "logw_max": 6.259877804533384,
+  "logw_range": 68.98090949150534
+}

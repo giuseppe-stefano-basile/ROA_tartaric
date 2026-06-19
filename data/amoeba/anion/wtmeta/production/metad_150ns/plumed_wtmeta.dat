@@ -1,0 +1,17 @@
+# OpenMM AMOEBA + PLUMED WTMetaD for anion.
+# Atom order must match config/dihedrals.json and the Poltype/TINKER system XYZ.
+# Bias only the slow PDF-relevant torsions: tau, gamma, gamma_prime.
+UNITS LENGTH=nm TIME=ps ENERGY=kj/mol
+WHOLEMOLECULES ENTITY0=1-14
+
+tau: TORSION ATOMS=2,4,8,12
+alpha_oh: TORSION ATOMS=6,5,4,8
+alpha_oh_prime: TORSION ATOMS=10,9,8,4
+gamma: TORSION ATOMS=14,12,8,4
+gamma_prime: TORSION ATOMS=1,2,4,8
+
+wt_tau: METAD ARG=tau PACE=1000 HEIGHT=0.4 SIGMA=0.2 BIASFACTOR=15.0 TEMP=300.0 FILE=HILLS_tau GRID_MIN=-pi GRID_MAX=pi GRID_BIN=720 CALC_RCT
+wt_gamma: METAD ARG=gamma PACE=1000 HEIGHT=0.3 SIGMA=0.18 BIASFACTOR=12.0 TEMP=300.0 FILE=HILLS_gamma GRID_MIN=-pi GRID_MAX=pi GRID_BIN=720 CALC_RCT
+wt_gamma_prime: METAD ARG=gamma_prime PACE=1000 HEIGHT=0.3 SIGMA=0.18 BIASFACTOR=12.0 TEMP=300.0 FILE=HILLS_gamma_prime GRID_MIN=-pi GRID_MAX=pi GRID_BIN=720 CALC_RCT
+
+PRINT STRIDE=500 ARG=tau,alpha_oh,alpha_oh_prime,gamma,gamma_prime,wt_tau.bias,wt_tau.rbias,wt_tau.rct,wt_gamma.bias,wt_gamma.rbias,wt_gamma.rct,wt_gamma_prime.bias,wt_gamma_prime.rbias,wt_gamma_prime.rct FILE=COLVAR

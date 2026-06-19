@@ -1,0 +1,112 @@
+
+[2026-05-29T12:37:42+02:00] Anion AMOEBA/OpenMM/PLUMED 150 ns campaign starting
+ROOT=/home/utente/giuseppe/jack
+RUN_DIR=/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion
+PARAM_DIR=/home/utente/giuseppe/jack/amoeba_parameterization/anion
+ENV_NAME=amoeba-openmm-plumed
+POLTYPE_ENV=poltype2-amoeba-pyscf
+GPU_ID=1
+OPENMM_PLATFORM=OpenCL
+DT_FS=1.0
+WTMETA_NS=150
+WTMETA_STEPS=150000000
+
+[2026-05-29T12:37:42+02:00] GPU status
+0, NVIDIA GeForce RTX 4090, 0, 12, 24564
+1, NVIDIA GeForce RTX 4090, 0, 31, 24564
+
+[2026-05-29T12:37:42+02:00] Missing anion final.xyz/final.key; launching Poltype2 AMOEBA parameterization
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+normal termination of xtb
+Running XTB optimization for extended conformer...
+Poltype -- Polarizable atom typer of small molecules for the AMOEBA polarizable force field
+Please cite:
+B. Walker, C. Liu, E. Wait, P. Ren, J. Comput. Chem. 2022, 43(23), 1530
+Version 2.3.1 Feb 2025
+Copyright (c)  Johnny Wu, Gaurav Chattree, Brandon Walker, Matthew Harger and Pengyu Ren 2019-2025
+All Rights Reserved
+##############################################################################################################
+Calling: analyze.x /home/utente/giuseppe/jack/tools/poltype2/Examples/Assets/water.xyz -k /home/utente/giuseppe/jack/tools/poltype2/Examples/Assets/water.key e> version.out
+
+For help, use: python dimorphite_dl.py --help
+
+If you use Dimorphite-DL in your research, please cite:
+Ropp PJ, Kaminsky JC, Yablonski S, Durrant JD (2019) Dimorphite-DL: An
+open-source program for enumerating the ionization states of drug-like small
+molecules. J Cheminform 11:14. doi:10.1186/s13321-019-0336-9.
+
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+Searching SMARTS database: 0it [00:00, ?it/s]Searching SMARTS database: 0it [00:00, ?it/s]
+amoeba09 search for [4, 3, 1, 0]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [4, 3, 1, 0]: 100%|██████████| 59/59 [00:00<00:00, 9961.92it/s]
+amoeba09 search for [6, 3, 1, 0]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [6, 3, 1, 0]: 100%|██████████| 59/59 [00:00<00:00, 8180.90it/s]
+amoeba09 search for [7, 3, 1, 0]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [7, 3, 1, 0]: 100%|██████████| 59/59 [00:00<00:00, 8162.55it/s]
+amoeba09 search for [5, 4, 3, 1]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [5, 4, 3, 1]: 100%|██████████| 59/59 [00:00<00:00, 4736.97it/s]
+amoeba09 search for [8, 7, 3, 1]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [8, 7, 3, 1]: 100%|██████████| 59/59 [00:00<00:00, 4569.97it/s]
+amoeba09 search for [10, 7, 3, 1]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [10, 7, 3, 1]: 100%|██████████| 59/59 [00:00<00:00, 2635.03it/s]
+amoeba09 search for [11, 7, 3, 1]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [11, 7, 3, 1]: 100%|██████████| 59/59 [00:00<00:00, 4407.74it/s]
+amoeba09 search for [4, 3, 1, 2]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [4, 3, 1, 2]: 100%|██████████| 59/59 [00:00<00:00, 6794.73it/s]
+amoeba09 search for [6, 3, 1, 2]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [6, 3, 1, 2]: 100%|██████████| 59/59 [00:00<00:00, 5763.96it/s]
+amoeba09 search for [7, 3, 1, 2]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [7, 3, 1, 2]: 100%|██████████| 59/59 [00:00<00:00, 6086.18it/s]
+amoeba09 search for [9, 8, 7, 3]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [9, 8, 7, 3]: 100%|██████████| 59/59 [00:00<00:00, 2612.80it/s]
+amoeba09 search for [12, 11, 7, 3]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [12, 11, 7, 3]: 100%|██████████| 59/59 [00:00<00:00, 6017.80it/s]
+amoeba09 search for [13, 11, 7, 3]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [13, 11, 7, 3]: 100%|██████████| 59/59 [00:00<00:00, 5532.89it/s]
+amoeba09 search for [8, 7, 3, 4]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [8, 7, 3, 4]: 100%|██████████| 59/59 [00:00<00:00, 5909.45it/s]
+amoeba09 search for [10, 7, 3, 4]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [10, 7, 3, 4]: 100%|██████████| 59/59 [00:00<00:00, 2629.69it/s]
+amoeba09 search for [11, 7, 3, 4]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [11, 7, 3, 4]: 100%|██████████| 59/59 [00:00<00:00, 3981.46it/s]
+amoeba09 search for [6, 3, 4, 5]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [6, 3, 4, 5]: 100%|██████████| 59/59 [00:00<00:00, 3581.66it/s]
+amoeba09 search for [7, 3, 4, 5]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [7, 3, 4, 5]: 100%|██████████| 59/59 [00:00<00:00, 2617.61it/s]
+amoeba09 search for [8, 7, 3, 6]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [8, 7, 3, 6]: 100%|██████████| 59/59 [00:00<00:00, 2613.66it/s]
+amoeba09 search for [10, 7, 3, 6]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [10, 7, 3, 6]: 100%|██████████| 59/59 [00:00<00:00, 2381.84it/s]
+amoeba09 search for [11, 7, 3, 6]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [11, 7, 3, 6]: 100%|██████████| 59/59 [00:00<00:00, 2554.89it/s]
+amoeba09 search for [12, 11, 7, 8]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [12, 11, 7, 8]: 100%|██████████| 59/59 [00:00<00:00, 6171.48it/s]
+amoeba09 search for [13, 11, 7, 8]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [13, 11, 7, 8]: 100%|██████████| 59/59 [00:00<00:00, 6192.02it/s]
+amoeba09 search for [10, 7, 8, 9]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [10, 7, 8, 9]: 100%|██████████| 59/59 [00:00<00:00, 3442.93it/s]
+amoeba09 search for [11, 7, 8, 9]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [11, 7, 8, 9]: 100%|██████████| 59/59 [00:00<00:00, 3722.94it/s]
+amoeba09 search for [12, 11, 7, 10]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [12, 11, 7, 10]: 100%|██████████| 59/59 [00:00<00:00, 5431.49it/s]
+amoeba09 search for [13, 11, 7, 10]:   0%|          | 0/59 [00:00<?, ?it/s]amoeba09 search for [13, 11, 7, 10]: 100%|██████████| 59/59 [00:00<00:00, 5587.35it/s]
+/home/utente/giuseppe/jack/tools/poltype2/PoltypeModules/torsionfit.py:1053: UserWarning: color is redundantly defined by the 'color' keyword argument and the fmt string "ro" (-> color='r'). The keyword argument will take precedence.
+  l1, = ax.plot(Sx,fitfunc_dict[clskey],'ro',color=cm.tab10(3),label='Fit')
+/home/utente/giuseppe/jack/tools/poltype2/PoltypeModules/torsionfit.py:1059: UserWarning: color is redundantly defined by the 'color' keyword argument and the fmt string "bo" (-> color='b'). The keyword argument will take precedence.
+  l2, = ax.plot(Sx,tor_energy_list,'bo',color=cm.tab10(0),label='QM-MM1')
+Optimization terminated successfully.
+         Current function value: 0.715637
+         Iterations: 15
+         Function evaluations: 30
+Optimization terminated successfully.
+         Current function value: 0.327388
+         Iterations: 16
+         Function evaluations: 32
+Optimization terminated successfully.
+         Current function value: 0.204418
+         Iterations: 16
+         Function evaluations: 32
+Optimization terminated successfully.
+         Current function value: 0.667801
+         Iterations: 15
+         Function evaluations: 30
+Optimization terminated successfully.
+         Current function value: 0.357419
+         Iterations: 16
+         Function evaluations: 32
+Optimization terminated successfully.
+         Current function value: 0.635877
+         Iterations: 16
+         Function evaluations: 32
+Optimization terminated successfully.
+         Current function value: 0.085925
+         Iterations: 16
+         Function evaluations: 32
+Optimization terminated successfully.
+         Current function value: 0.586299
+         Iterations: 16
+         Function evaluations: 32
+Optimization terminated successfully.
+         Current function value: 0.170359
+         Iterations: 16
+         Function evaluations: 32
+launch_150ns_campaign.sh: line 98: unexpected EOF while looking for matching `"'

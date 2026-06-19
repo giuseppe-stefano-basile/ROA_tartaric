@@ -1,0 +1,13 @@
+# Minimal AMOEBA Na+ parameters remapped from atom type 405/class 76 in
+# amoeba_ubiquitin.prm to avoid collision with Poltype solute type 405.
+
+atom        900   900    Na+   "Sodium Ion Na+"              11    22.990    0
+vdw         900               2.9550     0.2800
+
+multipole   900    0    0               1.00000
+                                        0.00000    0.00000    0.00000
+                                        0.00000
+                                        0.00000    0.00000
+                                        0.00000    0.00000    0.00000
+
+polarize    900          0.1200     0.3900

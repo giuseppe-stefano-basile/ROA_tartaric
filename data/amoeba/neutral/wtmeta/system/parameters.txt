@@ -1,0 +1,2 @@
+/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/system/final.key
+/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/neutral/system/amoeba_water.prm

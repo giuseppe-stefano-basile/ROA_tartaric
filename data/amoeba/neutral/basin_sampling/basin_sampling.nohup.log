@@ -1,0 +1,13 @@
+Launching T_m120_m120 rep1 on GPU 0 at 2026-05-25T12:24:27+02:00
+Launching T_m120_m120 rep2 on GPU 1 at 2026-05-25T12:24:27+02:00
+Launching T_m120_m120 rep3 on GPU 0 at 2026-05-26T05:02:20+02:00
+Launching T_m120_near0 rep1 on GPU 1 at 2026-05-26T05:02:20+02:00
+Launching T_m120_near0 rep2 on GPU 0 at 2026-05-26T20:07:08+02:00
+Launching T_m120_near0 rep3 on GPU 1 at 2026-05-26T20:07:08+02:00
+Launching T_m120_p60 rep1 on GPU 0 at 2026-05-27T07:41:51+02:00
+Launching T_m120_p60 rep2 on GPU 1 at 2026-05-27T07:41:51+02:00
+Launching T_m120_p60 rep3 on GPU 0 at 2026-05-27T20:40:59+02:00
+Launching T_near0_m120 rep1 on GPU 1 at 2026-05-27T20:40:59+02:00
+Launching T_near0_m120 rep2 on GPU 0 at 2026-05-28T08:19:06+02:00
+Launching T_near0_m120 rep3 on GPU 1 at 2026-05-28T08:19:06+02:00
+Campaign completed at 2026-05-28T20:16:58+02:00

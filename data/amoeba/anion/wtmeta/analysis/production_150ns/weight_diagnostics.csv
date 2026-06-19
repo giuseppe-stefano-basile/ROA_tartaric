@@ -1,0 +1,2 @@
+created,source_colvar,n_frames,time_start_ps,time_stop_ps,duration_ns,rbias_fields,ess,ess_fraction,top_0p1_percent_weight_mass,top_1_percent_weight_mass,top_5_percent_weight_mass,max_normalized_weight,logw_range
+2026-06-04T16:31:32,/home/utente/giuseppe/jack/runs/amoeba_openmm_plumed_wtmeta/anion/metad/COLVAR,300001,1120.0,151120.0,150.0,wt_tau.rbias;wt_gamma.rbias;wt_gamma_prime.rbias,12647.236713455864,0.04215731518713559,0.07475946707979521,0.37211097012643063,0.8269297503117234,0.0012292679707790212,68.31131520473673

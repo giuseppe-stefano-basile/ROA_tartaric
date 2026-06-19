@@ -1,0 +1,3 @@
+/home/utente/giuseppe/jack/runs/amoeba_basin_sampling_full_20260604/anion/system/final.key
+/home/utente/giuseppe/jack/runs/amoeba_basin_sampling_full_20260604/anion/system/amoeba_water.prm
+/home/utente/giuseppe/jack/runs/amoeba_basin_sampling_full_20260604/anion/system/amoeba_sodium_type900.prm
